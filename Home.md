@@ -7,7 +7,7 @@ This client software periodical checks configuration md5 hash from manager. For 
 
 ## Fastest way to creat openwisp-fw openwrt image
 Firstly, check what openwrt version its supported for your device. I recommend first test openwrt version without openwisp-fw. After you need openwrt image builder (download from openwrt website or compile from openwrt source code).
-Next step is in image builder directory add folder files. In this files folder add your custom config (ex. openvpn certs) and openwisp-fw files (all openwisp-fw files must be merged in system folders). After this use following command to create image (this command creates openwrt image for tp-link WDR4300 router):
+Next step is in image builder directory add folder files. In this files folder add your custom config (ex. [[openvpn]] certs  ) and openwisp-fw files (all openwisp-fw files must be merged in system folders). After this use following command to create image (this command creates openwrt image for tp-link WDR4300 router):
 `make image PROFILE=TLWDR4300 PACKAGES="openwisp-fw snmpd  -wpad-mini" FILES=files/`
 After several seconds you have openwrt image.
 
