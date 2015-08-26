@@ -1,7 +1,7 @@
 # Openwisp
 It's Openwisp configuration service's client in WiFi AP. This client software differs from from original openwisp-FW. 
 
-For installing client you need have OpenVPN server and OpenWISP Manager. Client software works on atheros based chips. 
+For installing client you need have OpenVPN server and OpenWISP Manager. Client software works on atheros based chips. Configuration format is UCI sintax, so it may work on other wireless chips.
 This client software periodical checks configuration md5 hash from manager. For more details check algorithm.
 ![](https://ktuedu-my.sharepoint.com/personal/vilpalu_ktu_lt/_layouts/15/guestaccess.aspx?guestaccesstoken=Av2d3%2bgLfWglVngrM9RNGsmIC40mcQtY3zo2NlmVMDo%3d&docid=0f03077cd559c4e99b863c2e803d7bd71)
 
